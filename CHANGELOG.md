@@ -1,5 +1,9 @@
 # Release Notes for Test Craft Plugin
 
+## 1.0.2 - 2026-12-15
+
+- Fixed a security vulnerability (GHSA-fxh7-g2q7-vvc4).
+
 ## 1.0.1 - 2026-12-12
 
 - Test release for checking staging webhooks.
