@@ -1,8 +1,13 @@
 # Release Notes for Test Craft Plugin
 
+## 1.0.4 - 2026-12-19
+
+- Test release for checking draft advisory disclosure.
+
 ## 1.0.3 - 2026-12-15
 
 - Test release for checking the Plugin Store GitHub App webhook.
+- Fixed a security vulnerability (GHSA-g6pm-4mxj-rhwj).
 
 ## 1.0.2 - 2026-12-15
 
